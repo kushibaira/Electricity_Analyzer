@@ -216,5 +216,5 @@ SECRET_KEY=your_session_secret
 - [Dataset source: add link]
 
 ## Author
-[Your Name] | PRN: [Your PRN] | Section: [Sec 5 / 6 / 7]
+B Kushi | PRN: 250200229 | Section: Sec 6
 [LinkedIn profile link] | [GitHub profile link]
